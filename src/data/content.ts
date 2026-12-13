@@ -406,7 +406,7 @@ const BLOG_POSTS_EN: BlogPost[] = [
   },
   {
     id: "oil-gas-drilling-fundamentals",
-    title: "Oil & Gas Drilling: From Bits to Bytes",
+    title: "Bits, Bytes and Words: Time Series Language Models for Drilling",
     date: "Mar 25, 2026",
     readTime: "18 min read",
     excerpt: "A field guide to drilling operations, sensors, and why this domain is such a rich testbed for time-series foundation models: drawn from my M.Sc. thesis on IndusTSLM with AIQ Intelligence.",

@@ -1,4 +1,4 @@
-# Oil & Gas Drilling: From Bits to Bytes
+# Bits, Bytes and Words: Time Series Language Models for Drilling
 
 ![IndusTSLM: time-series language models for drilling data.](/blog/industslm_logo.gif)
 
