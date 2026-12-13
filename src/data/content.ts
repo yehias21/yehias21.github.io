@@ -27,6 +27,11 @@ import nicholasLanePhoto from '../assets/gallery/nicholas-lane-iclr-rio.webp';
 import oilGasMd from '../blog/oil-gas-drilling-fundamentals.md?raw';
 import kalmanFiltersMd from '../blog/kalman-filters-deep-dive.md?raw';
 import samplingMd from '../blog/monte-carlo-to-diffusion.md?raw';
+import stillHumanMd from '../blog/still-human.md?raw';
+import weightSpaceHypeMd from '../blog/weight-space-programming-hype.md?raw';
+import makeYourDecisionMd from '../blog/make-your-decision.md?raw';
+import thinkingInSystemsMd from '../blog/thinking-in-systems.md?raw';
+import socialInterestMd from '../blog/social-interest.md?raw';
 
 // Downloadable CV, served from public/cv/. Rebuild it from the Overleaf
 // "CV" project (website version, without Aionic Labs) when the CV changes.
@@ -323,6 +328,61 @@ export const PROJECTS: Project[] = [
 
 const BLOG_POSTS_EN: BlogPost[] = [
   {
+    id: "still-human",
+    title: "Still Human: Navigating the Fifth Industrial Revolution",
+    date: "Dec 13, 2026",
+    readTime: "In progress",
+    excerpt: "What it means to be human as machines take on more of our work, how to navigate the change as a person, and where industry and academia are heading.",
+    content: stillHumanMd,
+    tags: ["Future of Work", "Industry 5.0", "Academia", "Industry"],
+    cover: "/blog/still_human_cover.webp",
+    coverTint: "#9a9488"
+  },
+  {
+    id: "weight-space-programming-hype",
+    title: "On the Hype of Weight Space Programming",
+    date: "Dec 13, 2026",
+    readTime: "In progress",
+    excerpt: "When LLMs started reading and writing neural network weights: where the idea comes from, what the replications found, how it fails, and when it is actually the right tool.",
+    content: weightSpaceHypeMd,
+    tags: ["Weight Space", "LLMs", "Model Editing", "Hypernetworks"],
+    cover: "/blog/weight_space_hype_cover.webp",
+    coverTint: "#ffe14d"
+  },
+  {
+    id: "make-your-decision",
+    title: "Make Your Decision",
+    date: "Dec 13, 2026",
+    readTime: "In progress",
+    excerpt: "Levers, No. 2. Like Aladdin runs scenarios on portfolios, LLMs and world models could simulate how a decision lands on each slice of the public, before you make it.",
+    content: makeYourDecisionMd,
+    tags: ["Decision Making", "Simulation", "LLMs", "Levers"],
+    cover: "/blog/make_your_decision_cover.webp",
+    coverTint: "#f4f1ea"
+  },
+  {
+    id: "thinking-in-systems",
+    title: "Thinking in Systems",
+    date: "Dec 13, 2026",
+    readTime: "In progress",
+    excerpt: "Levers, No. 1. Stocks, flows, feedback loops and leverage points: seeing the structure under the events, and deciding with it.",
+    content: thinkingInSystemsMd,
+    tags: ["Systems Thinking", "Decision Making", "Levers"],
+    cover: "/blog/thinking_in_systems_cover.webp",
+    coverTint: "#efe9dc"
+  },
+  {
+    id: "social-interest",
+    title: "Social Interest",
+    date: "Dec 13, 2026",
+    readTime: "In progress",
+    excerpt: "Why being good is the smartest decision you can make, through Freud, Adler and Frankl, game theory, sociology and the data.",
+    content: socialInterestMd,
+    tags: ["Psychology", "Game Theory", "Ethics", "Sociology"],
+    cover: "/blog/social_interest_cover.webp",
+    coverTint: "#121010"
+  },
+  {
     id: "monte-carlo-to-diffusion",
     title: "From Monte Carlo to Diffusion: Eighty Years of Learning to Sample",
     date: "Nov 7, 2026",
@@ -330,8 +390,8 @@ const BLOG_POSTS_EN: BlogPost[] = [
     excerpt: "How one question from 1940s Los Alamos, how to draw samples from a distribution you can only describe, runs through Metropolis, Gibbs, Langevin dynamics and score matching all the way to today's diffusion models.",
     content: samplingMd,
     tags: ["Sampling", "Generative Models", "Diffusion", "History of ML"],
-    cover: "/blog/sampling_cover.svg",
-    coverTint: "#2a4a8a"
+    cover: "/blog/sampling_cover.webp",
+    coverTint: "#f2ead8"
   },
   {
     id: "kalman-filters-deep-dive",
@@ -341,8 +401,8 @@ const BLOG_POSTS_EN: BlogPost[] = [
     excerpt: "Rebuilding the Kalman filter from the ground up: the predict-update rhythm, the Kalman gain as a dial between model and measurement, a worked tracking example, and the nonlinear extensions (EKF, UKF) you reach for in practice.",
     content: kalmanFiltersMd,
     tags: ["Mathematics", "State Estimation", "Time Series", "Robotics"],
-    cover: "/blog/kalman_cover.svg",
-    coverTint: "#2a4a8a"
+    cover: "/blog/kalman_cover.webp",
+    coverTint: "#1d1a2e"
   },
   {
     id: "oil-gas-drilling-fundamentals",
@@ -352,8 +412,8 @@ const BLOG_POSTS_EN: BlogPost[] = [
     excerpt: "A field guide to drilling operations, sensors, and why this domain is such a rich testbed for time-series foundation models: drawn from my M.Sc. thesis on IndusTSLM with AIQ Intelligence.",
     content: oilGasMd,
     tags: ["Oil & Gas", "Time Series", "Multimodal", "Industry 4.0"],
-    cover: "/blog/drilling_cover.svg",
-    coverTint: "#e3dacb"
+    cover: "/blog/drilling_cover.webp",
+    coverTint: "#efe4cc"
   }
 ];
 
